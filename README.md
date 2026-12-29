@@ -10,7 +10,16 @@ Once makers turn 18, they age out of Hack Club and are stuck between isolated Le
 2. **Weekly Ship Drops:** Teams submit a live URL, GitHub repo, and 2-minute unedited demo video to get peer feedback, first users, and partner DevTool credits.
 3. **Verified Ship Log:** A public, peer- and admin-verified portfolio of shipped projects and reliability scores.
 
+## Project Status
+- Planning phase complete. No application code has been written yet.
+
 ## Project Documentation
-- [Requirements](docs/REQUIREMENTS.md): Functional (`FR-01`–`FR-19`) and Non-Functional (`NFR-01`–`NFR-10`) requirements.
-- [Roadmap](docs/ROADMAP.md): MoSCoW scope and v1 1-minute demo script.
-- [Tech Stack](docs/TECH_STACK.md): Architecture decisions, database choice, and deferred tools.
+- [AI Context](AI_CONTEXT.md): Quick project briefing for contributors and AI assistants.
+- [Agent Working Rules](AGENTS.md): Repository rules, scope guards, and verification standards.
+- [Requirements](docs/REQUIREMENTS.md): Functional (`FR-01` to `FR-19`), Non-Functional (`NFR-01` to `NFR-10`), and acceptance tests.
+- [Architecture](docs/ARCHITECTURE.md): Request tracing, idempotency, PostgreSQL data model, and privacy rules.
+- [Tech Stack](docs/TECH_STACK.md): Layer choices, frontend decision matrix, and deferred tools.
+- [Roadmap](docs/ROADMAP.md): MoSCoW scope, engagement programs, rewards, and v1 demo script.
+- [Decisions](docs/DECISIONS.md): Key architectural and product decisions with rationale.
+- [Best Practices](docs/BEST_PRACTICES.md): Engineering conventions, security checks, and testing rules.
+- [Progress](docs/PROGRESS.md): Dated session log, verified artifacts, and next actions.
